@@ -1,0 +1,488 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@900&family=Manrope:wght@200;300;500;600;700;800&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Noto+Sans+Georgian:wght@100;200;300;400;500;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,700&family=Sora:wght@100;200;300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Ubuntu:wght@700&display=swap');
+
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  @media all and (max-width:576px){
+ font-size: 12px;
+  }
+}
+
+
+//banner
+
+$colorMain:#0395A8;
+$colorWhite:#fff;
+$colorLight:#F6F6F6;
+.bannerHeading {
+  color: $colorMain;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 3rem;
+
+  @media all and (max-width:992px) {
+    font-size: 2.5rem;
+  }
+  @media all and (max-width:768px) {
+    font-size: unset;
+  }
+}
+
+.bannerHeadingTwo {
+  color: $colorMain;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 2rem;
+  text-transform: uppercase;
+
+  @media all and (max-width:992px) {
+    font-size: 1.7rem;
+
+  }
+  @media all and (max-width:768px) {
+    font-size: unset;
+  }
+}
+
+.bannerPara {
+  color: $colorWhite;
+  font-weight: 300;
+  letter-spacing: 1px;
+  font-size: 2rem;
+
+  @media all and (max-width:992px) {
+    font-size: 1.7rem;
+
+  }
+  @media all and (max-width:768px) {
+    font-size: unset;
+  }
+}
+
+.bannerParaTwo {
+  color: $colorWhite;
+  font-weight: 300;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+
+  @media all and (max-width:992px) {
+    font-size: 1.2rem;
+
+  }
+  @media all and (max-width:768px) {
+    font-size: unset;
+  }
+}
+
+.colorRed {
+  color: $colorMain;
+}
+.colorWhite{
+  color: $colorWhite;
+}
+.bold {
+  font-weight: bold;
+}
+
+.banner {
+  position: relative;
+  @media all and (max-width:992px) {
+    margin-top: 4rem;
+  }
+   
+
+  img {
+    max-height: 100vh;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.8));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+@keyframes navBlack {
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+.navBlack{
+background-color: #000;
+animation: navBlack 0.3s ease-in;
+}
+.customNav {
+  .logo {
+    max-width: 90px;
+
+    @media all and (max-width:992px) {
+      max-width: 50px;
+    }
+  }
+
+  @media all and (max-width:992px) {
+    background-color: #000;
+  }
+
+  ul {
+    li {
+      padding: 0.5rem;
+
+      @media all and (max-width:992px) {
+        padding: 0 0.5rem;
+      }
+
+      a {
+        color: $colorWhite;
+        letter-spacing: 1px;
+        transition: all 0.4s ease-in-out;
+
+        &:hover {
+          color: $colorMain;
+        }
+
+      }
+
+      .active {
+        color: $colorMain;
+      }
+    }
+  }
+
+  .navbar-toggler {
+    outline: none;
+    box-shadow: none;
+    border: none;
+
+    i {
+      color: $colorMain;
+      font-size: 1.5rem;
+    }
+  }
+}
+
+.bannerBefore {
+  padding-left: 1.3rem;
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  border-left: 4px solid $colorMain;
+
+  .icons {
+    .iconContainer {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-content: center;
+      margin-top: 0.5rem;
+      border-radius: 50%;
+      background-color: $colorMain;
+
+      i {
+        font-size: 1.2rem;
+        color: $colorWhite;
+      }
+    }
+  }
+
+  @media all and (max-width: 768px) {
+    display: none;
+  }
+}
+
+.relative {
+  position: relative;
+}
+
+.bannerBtn {
+  border: 0;
+  border-radius: 0;
+  background-color: $colorMain;
+  color: $colorWhite;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 0.9rem 4rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    background-color: $colorWhite;
+    color: $colorMain;
+  }
+
+
+  @media all and (max-width:768px) {
+    padding: 0.5rem 2rem;
+    font-size: normal;
+    text-transform: capitalize;
+    letter-spacing: normal;
+    font-weight: normal;
+  }
+
+}
+
+//banner Bottom
+
+
+.bannerBottom{
+  padding: 2rem 0;
+  background-color: $colorLight;
+  display: none;
+  @media all and(max-width:768px){
+    display: block;
+  }
+  .bottomIcons {
+    .icons {
+      display: flex;
+      justify-content: center;
+      .iconContainer {
+        width: 40px;
+        height: 40px;
+        display: grid;
+        place-content: center;
+        margin:0 0.5rem;
+        border-radius: 50%;
+        background-color: $colorMain;  
+        i {
+          font-size: 1.2rem;
+          color: $colorWhite;
+        }
+      }
+    }
+   
+  }
+}
+
+
+//who we are
+
+@keyframes less {
+  from{
+    height: 100%;
+  }
+  to{
+    height: 50%;
+  }
+}
+
+@keyframes high {
+  from{
+    height: 50%;
+  }
+  to{
+    height: 100%;
+  }
+}
+.whoWeAre{
+  padding: 4rem 0;
+  transition: all 2s ease-in;
+
+  @media all and (max-width:768px){
+    padding: 2rem 0;
+  }
+ 
+}
+
+.lines{
+  position: relative;
+  transition: all 2s ease-in;
+  &:hover{
+    &::before{
+      animation: less 0.5s ease-in;
+      height: 50%;
+    }
+    &::after{
+      animation: high 0.5s ease-in;
+      height: 100%;
+    }
+  }
+  &::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 4px;
+    animation: high 0.5s ease-in;
+    background-color: $colorMain;
+    @media all and (max-width:768px){
+      display: none;
+    }
+  }
+
+  &::after{
+    content: "";
+    position: absolute;
+    animation: less 0.5s ease-in;
+    top: 0;
+    left: -6px;
+    height: 50%;
+    width: 4px;
+    background-color: $colorMain;
+
+    @media all and (max-width:768px){
+      display: none;
+    }
+  }
+ }
+.justify{
+  text-align: justify;
+}
+.generalHeading{
+font-weight: 300;
+text-transform: uppercase;
+span{
+  color: $colorMain;
+  font-weight: 600;
+}
+}
+
+
+//what we do
+
+.triangle{
+  max-width: 250px;
+}
+
+//about
+
+.about{
+  background-color: $colorLight;
+  padding: 5rem 0;
+  @media all and (max-width:768px){
+    padding: 3rem 0;
+  }
+ 
+
+  .aboutContent{
+    min-height: 160px;
+  }
+}
+.philosophy{
+  padding: 5rem 0;
+}
+
+a{
+  text-decoration: none;
+}
+
+.caption{
+  position: relative;
+  width: fit-content;
+  &::after{
+    position: absolute;
+    bottom: -2rem;left: 0;
+    font-size: 1rem;
+
+    content: "—Eric Ries";
+  }
+}
+
+.captionOne{
+  position: relative;
+  width: fit-content;
+  &::after{
+    position: absolute;
+    bottom: -2rem;
+    left: 0;
+    font-size: 1rem;
+    content: "—A. Sumpter, MA, LAC";
+  }
+}
+
+.techOne{
+ 
+  padding: 1rem;
+  background-color: $colorWhite;
+  border-radius: 50%;
+  display: grid;
+  height: 300px;
+  width: 300px;
+  place-content: center;
+  img{
+    max-width:250px ;
+  }
+@media all and (max-width:992px){
+  height: 200px;
+  width: 200px;
+  img{
+    max-width: 150px;
+  }
+}
+ 
+}
+
+ 
+
+//footer
+
+.footer{
+  padding: 3rem 0;
+  padding-bottom: 1rem;
+  background-color: #000;
+}
+
+.footerLogo{
+  max-width: 60px;
+}
+
+.footerUl{
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  li{
+    i{
+      color: $colorMain;
+      width: 1.2rem;
+    }
+    a{
+      color: $colorWhite;
+      &:hover{
+        color: $colorMain;
+      }
+    }
+  }
+}
+
+.inline{
+  padding: 0;
+  margin: 0;list-style: none;
+  li{
+    display: inline-block;
+    padding: 0 0.4rem;
+    position: relative;
+
+    &::after{
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 0;
+      height: 1rem;
+      width: 2px;background-color: $colorMain;
+    }
+
+    a{
+      color: $colorWhite;
+      &:hover{
+        color: $colorMain;
+      }
+    }
+  }
+}

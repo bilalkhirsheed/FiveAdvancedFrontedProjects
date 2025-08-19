@@ -1,0 +1,579 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Kanit:wght@900&family=Manrope:wght@200;300;500;600;700;800&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Noto+Sans+Georgian:wght@100;200;300;400;500;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,500;1,700&family=Sora:wght@100;200;300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Ubuntu:wght@700&display=swap");
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+@media all and (max-width: 576px) {
+  body {
+    font-size: 12px;
+  }
+}
+
+.bannerHeading {
+  color: #0395A8;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 3rem;
+}
+
+@media all and (max-width: 992px) {
+  .bannerHeading {
+    font-size: 2.5rem;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .bannerHeading {
+    font-size: unset;
+  }
+}
+
+.bannerHeadingTwo {
+  color: #0395A8;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+@media all and (max-width: 992px) {
+  .bannerHeadingTwo {
+    font-size: 1.7rem;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .bannerHeadingTwo {
+    font-size: unset;
+  }
+}
+
+.bannerPara {
+  color: #fff;
+  font-weight: 300;
+  letter-spacing: 1px;
+  font-size: 2rem;
+}
+
+@media all and (max-width: 992px) {
+  .bannerPara {
+    font-size: 1.7rem;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .bannerPara {
+    font-size: unset;
+  }
+}
+
+.bannerParaTwo {
+  color: #fff;
+  font-weight: 300;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+}
+
+@media all and (max-width: 992px) {
+  .bannerParaTwo {
+    font-size: 1.2rem;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .bannerParaTwo {
+    font-size: unset;
+  }
+}
+
+.colorRed {
+  color: #0395A8;
+}
+
+.colorWhite {
+  color: #fff;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.banner {
+  position: relative;
+}
+
+@media all and (max-width: 992px) {
+  .banner {
+    margin-top: 4rem;
+  }
+}
+
+.banner img {
+  max-height: 100vh;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.banner .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(rgba(0, 0, 0, 0.85)), to(rgba(0, 0, 0, 0.8)));
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.8));
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+@-webkit-keyframes navBlack {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes navBlack {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.navBlack {
+  background-color: #000;
+  -webkit-animation: navBlack 0.3s ease-in;
+          animation: navBlack 0.3s ease-in;
+}
+
+.customNav .logo {
+  max-width: 90px;
+}
+
+@media all and (max-width: 992px) {
+  .customNav .logo {
+    max-width: 50px;
+  }
+}
+
+@media all and (max-width: 992px) {
+  .customNav {
+    background-color: #000;
+  }
+}
+
+.customNav ul li {
+  padding: 0.5rem;
+}
+
+@media all and (max-width: 992px) {
+  .customNav ul li {
+    padding: 0 0.5rem;
+  }
+}
+
+.customNav ul li a {
+  color: #fff;
+  letter-spacing: 1px;
+  -webkit-transition: all 0.4s ease-in-out;
+  transition: all 0.4s ease-in-out;
+}
+
+.customNav ul li a:hover {
+  color: #0395A8;
+}
+
+.customNav ul li .active {
+  color: #0395A8;
+}
+
+.customNav .navbar-toggler {
+  outline: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border: none;
+}
+
+.customNav .navbar-toggler i {
+  color: #0395A8;
+  font-size: 1.5rem;
+}
+
+.bannerBefore {
+  padding-left: 1.3rem;
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  border-left: 4px solid #0395A8;
+}
+
+.bannerBefore .icons .iconContainer {
+  width: 40px;
+  height: 40px;
+  display: -ms-grid;
+  display: grid;
+  place-content: center;
+  margin-top: 0.5rem;
+  border-radius: 50%;
+  background-color: #0395A8;
+}
+
+.bannerBefore .icons .iconContainer i {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+@media all and (max-width: 768px) {
+  .bannerBefore {
+    display: none;
+  }
+}
+
+.relative {
+  position: relative;
+}
+
+.bannerBtn {
+  border: 0;
+  border-radius: 0;
+  background-color: #0395A8;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 0.9rem 4rem;
+  text-transform: uppercase;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+.bannerBtn:hover {
+  background-color: #fff;
+  color: #0395A8;
+}
+
+@media all and (max-width: 768px) {
+  .bannerBtn {
+    padding: 0.5rem 2rem;
+    font-size: normal;
+    text-transform: capitalize;
+    letter-spacing: normal;
+    font-weight: normal;
+  }
+}
+
+.bannerBottom {
+  padding: 2rem 0;
+  background-color: #F6F6F6;
+  display: none;
+}
+
+@media all and (max-width: 768px) {
+  .bannerBottom {
+    display: block;
+  }
+}
+
+.bannerBottom .bottomIcons .icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.bannerBottom .bottomIcons .icons .iconContainer {
+  width: 40px;
+  height: 40px;
+  display: -ms-grid;
+  display: grid;
+  place-content: center;
+  margin: 0 0.5rem;
+  border-radius: 50%;
+  background-color: #0395A8;
+}
+
+.bannerBottom .bottomIcons .icons .iconContainer i {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+@-webkit-keyframes less {
+  from {
+    height: 100%;
+  }
+  to {
+    height: 50%;
+  }
+}
+
+@keyframes less {
+  from {
+    height: 100%;
+  }
+  to {
+    height: 50%;
+  }
+}
+
+@-webkit-keyframes high {
+  from {
+    height: 50%;
+  }
+  to {
+    height: 100%;
+  }
+}
+
+@keyframes high {
+  from {
+    height: 50%;
+  }
+  to {
+    height: 100%;
+  }
+}
+
+.whoWeAre {
+  padding: 4rem 0;
+  -webkit-transition: all 2s ease-in;
+  transition: all 2s ease-in;
+}
+
+@media all and (max-width: 768px) {
+  .whoWeAre {
+    padding: 2rem 0;
+  }
+}
+
+.lines {
+  position: relative;
+  -webkit-transition: all 2s ease-in;
+  transition: all 2s ease-in;
+}
+
+.lines:hover::before {
+  -webkit-animation: less 0.5s ease-in;
+          animation: less 0.5s ease-in;
+  height: 50%;
+}
+
+.lines:hover::after {
+  -webkit-animation: high 0.5s ease-in;
+          animation: high 0.5s ease-in;
+  height: 100%;
+}
+
+.lines::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 4px;
+  -webkit-animation: high 0.5s ease-in;
+          animation: high 0.5s ease-in;
+  background-color: #0395A8;
+}
+
+@media all and (max-width: 768px) {
+  .lines::before {
+    display: none;
+  }
+}
+
+.lines::after {
+  content: "";
+  position: absolute;
+  -webkit-animation: less 0.5s ease-in;
+          animation: less 0.5s ease-in;
+  top: 0;
+  left: -6px;
+  height: 50%;
+  width: 4px;
+  background-color: #0395A8;
+}
+
+@media all and (max-width: 768px) {
+  .lines::after {
+    display: none;
+  }
+}
+
+.justify {
+  text-align: justify;
+}
+
+.generalHeading {
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.generalHeading span {
+  color: #0395A8;
+  font-weight: 600;
+}
+
+.triangle {
+  max-width: 250px;
+}
+
+.about {
+  background-color: #F6F6F6;
+  padding: 5rem 0;
+}
+
+@media all and (max-width: 768px) {
+  .about {
+    padding: 3rem 0;
+  }
+}
+
+.about .aboutContent {
+  min-height: 160px;
+}
+
+.philosophy {
+  padding: 5rem 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.caption {
+  position: relative;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.caption::after {
+  position: absolute;
+  bottom: -2rem;
+  left: 0;
+  font-size: 1rem;
+  content: "—Eric Ries";
+}
+
+.captionOne {
+  position: relative;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.captionOne::after {
+  position: absolute;
+  bottom: -2rem;
+  left: 0;
+  font-size: 1rem;
+  content: "—A. Sumpter, MA, LAC";
+}
+
+.techOne {
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 50%;
+  display: -ms-grid;
+  display: grid;
+  height: 300px;
+  width: 300px;
+  place-content: center;
+}
+
+.techOne img {
+  max-width: 250px;
+}
+
+@media all and (max-width: 992px) {
+  .techOne {
+    height: 200px;
+    width: 200px;
+  }
+  .techOne img {
+    max-width: 150px;
+  }
+}
+
+.footer {
+  padding: 3rem 0;
+  padding-bottom: 1rem;
+  background-color: #000;
+}
+
+.footerLogo {
+  max-width: 60px;
+}
+
+.footerUl {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footerUl li i {
+  color: #0395A8;
+  width: 1.2rem;
+}
+
+.footerUl li a {
+  color: #fff;
+}
+
+.footerUl li a:hover {
+  color: #0395A8;
+}
+
+.inline {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.inline li {
+  display: inline-block;
+  padding: 0 0.4rem;
+  position: relative;
+}
+
+.inline li::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  right: 0;
+  height: 1rem;
+  width: 2px;
+  background-color: #0395A8;
+}
+
+.inline li a {
+  color: #fff;
+}
+
+.inline li a:hover {
+  color: #0395A8;
+}
+/*# sourceMappingURL=styles.css.map */

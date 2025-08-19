@@ -1,0 +1,302 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f0f8ff;
+}
+
+p {
+  color: #3d3d50;
+  font-weight: 300;
+}
+
+p span {
+  color: #852b88;
+}
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.mt-z-5 {
+  margin-top: 0.5rem;
+}
+
+.container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+@media all and (max-width: 768px) {
+  .container {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: column-reverse;
+            flex-direction: column-reverse;
+  }
+}
+
+.container .content {
+  -webkit-box-flex: 50%;
+      -ms-flex: 50%;
+          flex: 50%;
+}
+
+.container .image {
+  -webkit-box-flex: 50%;
+      -ms-flex: 50%;
+          flex: 50%;
+  background-image: -webkit-gradient(linear, left top, left bottom, from(rgba(255, 255, 255, 0.5)), to(rgba(255, 255, 255, 0.5))), url("../img/profile.jpg");
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("../img/profile.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0 10%;
+  text-align: center;
+}
+
+@media all and (max-width: 768px) {
+  .container .image {
+    -webkit-box-flex: 100%;
+        -ms-flex: 100%;
+            flex: 100%;
+    padding: 3rem 1rem;
+    height: 100vh;
+    flex: 100%;
+  }
+}
+
+.container .image .heading {
+  font-size: 2.5rem;
+  color: #780000;
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  margin-top: auto;
+}
+
+@media all and (max-width: 768px) {
+  .container .image .heading {
+    font-size: 1.5rem;
+  }
+}
+
+.container .image .sub-heading {
+  font-size: 1.5rem;
+  color: #852b88;
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.container .image .sub-heading span {
+  color: #780000;
+}
+
+@media all and (max-width: 768px) {
+  .container .image .sub-heading {
+    font-size: 1.2rem;
+  }
+}
+
+.container .image .buttons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-top: 0.5rem;
+  overflow: hidden;
+  width: 100%;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.container .image .buttons a {
+  padding: 0.7rem 1rem;
+  color: #fff;
+  min-width: 130px;
+  background-image: -webkit-gradient(linear, left top, right top, from(#AB2275), to(#32327C));
+  background-image: linear-gradient(90deg, #AB2275, #32327C);
+  text-decoration: none;
+  margin-right: 1rem;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+.container .image .buttons a:hover {
+  background-color: #780000;
+  color: #fff;
+}
+
+@media all and (max-width: 768px) {
+  .container .image .buttons a {
+    padding: 0.7rem;
+    font-size: 0.8rem;
+    min-width: 110px;
+  }
+}
+
+.main-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  padding: 2rem 1rem;
+}
+
+@media all and (max-width: 768px) {
+  .main-content {
+    position: unset;
+    width: 100%;
+  }
+}
+
+.icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+
+.icons a {
+  background-image: -webkit-gradient(linear, left top, right top, from(#AB2275), to(#32327C));
+  background-image: linear-gradient(90deg, #AB2275, #32327C);
+  width: 3rem;
+  height: 3rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border-radius: 50%;
+  margin: 0 0.5rem;
+  overflow: hidden;
+}
+
+.icons a img {
+  width: 30px;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+.icons a:hover {
+  width: 3.1rem;
+}
+
+.icons a:hover img {
+  -webkit-transform: rotate(360deg);
+          transform: rotate(360deg);
+}
+
+@media all and (max-width: 768px) {
+  .icons {
+    margin-top: 3rem;
+  }
+}
+
+.inner {
+  margin-bottom: 1rem;
+  padding-bottom: 2rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media all and (max-width: 768px) {
+  .inner {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+
+.inner .inner-heading {
+  -webkit-box-flex: 20%;
+      -ms-flex: 20%;
+          flex: 20%;
+}
+
+.inner .inner-heading h4 {
+  background: -webkit-gradient(linear, left top, right top, from(#AB2275), to(#32327C));
+  background: linear-gradient(90deg, #AB2275, #32327C);
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.3rem;
+}
+
+@media all and (max-width: 768px) {
+  .inner .inner-heading h4 {
+    font-size: 1.2rem;
+  }
+}
+
+.inner .inner-content {
+  -webkit-box-flex: 80%;
+      -ms-flex: 80%;
+          flex: 80%;
+  padding: 0 2rem;
+}
+
+@media all and (max-width: 768px) {
+  .inner .inner-content {
+    padding: 0;
+  }
+}
+
+.inner .inner-content .exp-section h4 a {
+  text-decoration: none;
+  color: #3d3d50;
+}
+
+.date {
+  font-size: small;
+  color: #852b88;
+}
+
+::-webkit-scrollbar {
+  width: 0.4rem;
+  background-color: #f0f8ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#AB2275), to(#32327C));
+  background-image: linear-gradient(180deg, #AB2275, #32327C);
+  border-radius: 1rem;
+}
+/*# sourceMappingURL=style.css.map */
